@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Product Display</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            background: white;
+            border: 3px solid #173b61;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+            overflow: hidden;
+        }
+
+        header {
+            background-color: #102f52;
+            color: white;
+            padding: 10px 15px;
+        }
+
+        header h2 {
+            margin: 5px;
+        }
+
+        header p {
+            font-size: 12px;
+        }
+
+        nav {
+            background-color: #174675;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 13px;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            margin: 15px;
+            padding: 15px;
+            border: 2px solid #d5e0e8;
+            border-radius: 10px;
+        }
+
+        .product-image {
+            width: 50%;
+            text-align: center;
+        }
+
+        .laptop {
+            width: 170px;
+            margin: auto;
+        }
+
+        .screen {
+            height: 90px;
+            background-color: #2864a9;
+            border: 7px solid #333;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .circle {
+            width: 65px;
+            height: 65px;
+            background-color: #50a8d5;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0;
+            left: 45px;
+        }
+
+        .base {
+            width: 210px;
+            height: 15px;
+            background-color: #aeb9c5;
+            margin-left: -20px;
+            clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+        }
+
+        .details {
+            width: 45%;
+            color: #263746;
+        }
+
+        .details h2 {
+            font-size: 22px;
+        }
+
+        .details p {
+            font-size: 13px;
+        }
+
+        .details ul {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .purchase {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .price {
+            color: #d33b3b;
+            font-size: 19px;
+        }
+
+        button {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .buy {
+            background-color: #1681c5;
+        }
+
+        .cart {
+            background-color: #e69a39;
+        }
+
+        button:hover {
+            opacity: 0.7;
+        }
+
+        @media (max-width: 600px) {
+            .product {
+                flex-direction: column;
+            }
+
+            .details, .product-image {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h2>TechStore | Product Details</h2>
+            <p>Explore specifications and offers on our latest devices.</p>
+        </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Offers</a>
+            <a href="#">Support</a>
+        </nav>
+
+        <div class="product">
+
+            <div class="product-image">
+
+                <div class="laptop">
+                    <div class="screen">
+                        <div class="circle"></div>
+                    </div>
+
+                    <div class="base"></div>
+                </div>
+
+            </div>
+
+            <div class="details">
+
+                <h2>UltraBook Pro 14</h2>
+
+                <p>Lightweight performance laptop</p>
+
+                <h3>Specifications</h3>
+
+                <ul>
+                    <li>16 GB RAM | 512 GB SSD</li>
+                    <li>14-inch Full HD display</li>
+                    <li>Long battery life</li>
+                    <li>1-year manufacturer warranty</li>
+                </ul>
+
+                <div class="purchase">
+
+                    <h2 class="price">₹84,900</h2>
+
+                    <button class="buy">Buy Now</button>
+
+                    <button class="cart">Add to Cart</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
